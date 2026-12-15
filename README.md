@@ -2,9 +2,9 @@
 
 A curated list of companies and their job boards, automatically updated daily.
 
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-15
 
-**Total companies:** 14323
+**Total companies:** 14358
 
 ## Protocols
 
@@ -278,6 +278,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Acma Engineers Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=196800457N](https://www.mycareersfuture.gov.sg/search?uen=196800457N) |
 | Acme Associates Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200600441Z](https://www.mycareersfuture.gov.sg/search?uen=200600441Z) |
 | Acme Employment Agency Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202515663D](https://www.mycareersfuture.gov.sg/search?uen=202515663D) |
+| Acot Precision Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198801045H](https://www.mycareersfuture.gov.sg/search?uen=198801045H) |
 | Acoustic & Lighting System Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200311031M](https://www.mycareersfuture.gov.sg/search?uen=200311031M) |
 | Acp Computer Training School Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200715323E](https://www.mycareersfuture.gov.sg/search?uen=200715323E) |
 | Acqual Engineering Llp | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=T12LL0579G](https://www.mycareersfuture.gov.sg/search?uen=T12LL0579G) |
@@ -472,6 +473,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Ag Aesthetics (Singapore) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198701916H](https://www.mycareersfuture.gov.sg/search?uen=198701916H) |
 | Ag Audit & Assurance | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=T14PF0008A](https://www.mycareersfuture.gov.sg/search?uen=T14PF0008A) |
 | Ag Builders Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200905297M](https://www.mycareersfuture.gov.sg/search?uen=200905297M) |
+| Ag Services Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201925682E](https://www.mycareersfuture.gov.sg/search?uen=201925682E) |
 | Agape Communications Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199805055M](https://www.mycareersfuture.gov.sg/search?uen=199805055M) |
 | Agape Cp Holdings Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201435153E](https://www.mycareersfuture.gov.sg/search?uen=201435153E) |
 | Agape Enterprise Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200411980Z](https://www.mycareersfuture.gov.sg/search?uen=200411980Z) |
@@ -817,7 +819,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | [Amber Finance](https://amberfi.io) | bamboohr | [https://amber.bamboohr.com/careers](https://amber.bamboohr.com/careers) |
 | Amber Group | bamboohr | [https://ambergroup.bamboohr.com/careers](https://ambergroup.bamboohr.com/careers) |
 | [Ambience Healthcare](https://ambiencehealthcare.com/) | ashby | [https://jobs.ashbyhq.com/ambiencehealthcare](https://jobs.ashbyhq.com/ambiencehealthcare) |
-| [Ambient.ai](https://ambient.finance/) | recruitee | [https://ambient.recruitee.com](https://ambient.recruitee.com) |
+| [Ambient](https://ambient.finance/) | recruitee | [https://ambient.recruitee.com](https://ambient.recruitee.com) |
 | Ambiq Micro Singapore Private Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202020055D](https://www.mycareersfuture.gov.sg/search?uen=202020055D) |
 | Ambition Group Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200611680D](https://www.mycareersfuture.gov.sg/search?uen=200611680D) |
 | Amboss | ashby | [https://jobs.ashbyhq.com/amboss](https://jobs.ashbyhq.com/amboss) |
@@ -1351,6 +1353,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Atom Computing | lever | [https://jobs.lever.co/atomcomputing](https://jobs.lever.co/atomcomputing) |
 | Atomic Form | ashby | [https://jobs.ashbyhq.com/atomic](https://jobs.ashbyhq.com/atomic) |
 | Atomic Industries | ashby | [https://jobs.ashbyhq.com/atomicindustries](https://jobs.ashbyhq.com/atomicindustries) |
+| Atomic Recruitment Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202236319D](https://www.mycareersfuture.gov.sg/search?uen=202236319D) |
 | Atomionics Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201815463Z](https://www.mycareersfuture.gov.sg/search?uen=201815463Z) |
 | Atomrecruit Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201502403E](https://www.mycareersfuture.gov.sg/search?uen=201502403E) |
 | [Atoms](https://atoms.co/) | greenhouse | [https://boards.greenhouse.io/atoms](https://boards.greenhouse.io/atoms) |
@@ -2139,6 +2142,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Bsm Engineering & Construction Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201619035D](https://www.mycareersfuture.gov.sg/search?uen=201619035D) |
 | [Bsport](https://pro.bsport.io) | teamtailor | [https://bsport.teamtailor.com/jobs](https://bsport.teamtailor.com/jobs) |
 | Bsr Engineering Construction Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202545519E](https://www.mycareersfuture.gov.sg/search?uen=202545519E) |
+| Bss Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200816046Z](https://www.mycareersfuture.gov.sg/search?uen=200816046Z) |
 | Bst Consultants Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200805593H](https://www.mycareersfuture.gov.sg/search?uen=200805593H) |
 | Bst Credit Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201006410M](https://www.mycareersfuture.gov.sg/search?uen=201006410M) |
 | Bt Automation Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202201882M](https://www.mycareersfuture.gov.sg/search?uen=202201882M) |
@@ -3193,6 +3197,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | [CVS Health](https://jobs.cvshealth.com) | phenom | [phenom/https://jobs.cvshealth.com/us/en/search-results](phenom/https://jobs.cvshealth.com/us/en/search-results) |
 | Cw Aero Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201702849G](https://www.mycareersfuture.gov.sg/search?uen=201702849G) |
 | Cw Asset Management Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202132716Z](https://www.mycareersfuture.gov.sg/search?uen=202132716Z) |
+| Cw Builder Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202036518N](https://www.mycareersfuture.gov.sg/search?uen=202036518N) |
 | Cwg Innovations Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202623679K](https://www.mycareersfuture.gov.sg/search?uen=202623679K) |
 | Cwmw Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202511214G](https://www.mycareersfuture.gov.sg/search?uen=202511214G) |
 | Cwt Integrated Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197701671C](https://www.mycareersfuture.gov.sg/search?uen=197701671C) |
@@ -3304,6 +3309,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Datalec Precision Installations Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201930282D](https://www.mycareersfuture.gov.sg/search?uen=201930282D) |
 | Datality Lab Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202120104G](https://www.mycareersfuture.gov.sg/search?uen=202120104G) |
 | Datapost Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199404610D](https://www.mycareersfuture.gov.sg/search?uen=199404610D) |
+| Datatech Integrator Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201839696C](https://www.mycareersfuture.gov.sg/search?uen=201839696C) |
 | [Datatonic](https://datatonic.com) | ashby | [https://jobs.ashbyhq.com/datatonic](https://jobs.ashbyhq.com/datatonic) |
 | Datayoo Application Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202427320D](https://www.mycareersfuture.gov.sg/search?uen=202427320D) |
 | Date High Flyers International Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200404838Z](https://www.mycareersfuture.gov.sg/search?uen=200404838Z) |
@@ -3633,6 +3639,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | [Doxel](https://doxel.ai) | lever | [https://jobs.lever.co/doxel](https://jobs.lever.co/doxel) |
 | Doximity | greenhouse | [https://boards.greenhouse.io/doximity](https://boards.greenhouse.io/doximity) |
 | Doxon Engineering Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198905477R](https://www.mycareersfuture.gov.sg/search?uen=198905477R) |
+| Doyen Construction & Engineering Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201619650C](https://www.mycareersfuture.gov.sg/search?uen=201619650C) |
 | Dp Architects Pte Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197501778E](https://www.mycareersfuture.gov.sg/search?uen=197501778E) |
 | Dp Engineers Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201004754W](https://www.mycareersfuture.gov.sg/search?uen=201004754W) |
 | Dp Smile Clinic Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202552645D](https://www.mycareersfuture.gov.sg/search?uen=202552645D) |
@@ -4818,6 +4825,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | G & L Precision Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200416600R](https://www.mycareersfuture.gov.sg/search?uen=200416600R) |
 | G - Energy Global Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200512464E](https://www.mycareersfuture.gov.sg/search?uen=200512464E) |
 | G And B Service Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201605285M](https://www.mycareersfuture.gov.sg/search?uen=201605285M) |
+| G Element Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200100431H](https://www.mycareersfuture.gov.sg/search?uen=200100431H) |
 | G P Manufacturing (S) Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198904604G](https://www.mycareersfuture.gov.sg/search?uen=198904604G) |
 | G Star Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201410910Z](https://www.mycareersfuture.gov.sg/search?uen=201410910Z) |
 | G&o Maritime Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201407843M](https://www.mycareersfuture.gov.sg/search?uen=201407843M) |
@@ -4861,7 +4869,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Game Reign Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202016212H](https://www.mycareersfuture.gov.sg/search?uen=202016212H) |
 | GameChanger | ashby | [https://jobs.ashbyhq.com/gamechanger](https://jobs.ashbyhq.com/gamechanger) |
 | [Gameloft](https://gameloft.com) | teamtailor | [https://gameloft.teamtailor.com/jobs](https://gameloft.teamtailor.com/jobs) |
-| [Gamma.app](https://www.gamma.xyz) | ashby | [https://jobs.ashbyhq.com/gamma](https://jobs.ashbyhq.com/gamma) |
+| [Gamma](https://www.gamma.xyz) | ashby | [https://jobs.ashbyhq.com/gamma](https://jobs.ashbyhq.com/gamma) |
 | Gammon Pte. Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198001094M](https://www.mycareersfuture.gov.sg/search?uen=198001094M) |
 | Gamuda Berhad Singapore Branch | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=T16FC0151A](https://www.mycareersfuture.gov.sg/search?uen=T16FC0151A) |
 | Gan Teck Kar Investments Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199002368D](https://www.mycareersfuture.gov.sg/search?uen=199002368D) |
@@ -4973,10 +4981,11 @@ A curated list of companies and their job boards, automatically updated daily.
 | Gf+A Global Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200614389G](https://www.mycareersfuture.gov.sg/search?uen=200614389G) |
 | Gh Engineering Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199206456R](https://www.mycareersfuture.gov.sg/search?uen=199206456R) |
 | Ghim Li Global Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199904299D](https://www.mycareersfuture.gov.sg/search?uen=199904299D) |
-| [Ghost](https://kujira.network/borrow) | greenhouse | [https://boards.greenhouse.io/ghost](https://boards.greenhouse.io/ghost) |
 | [Ghost](https://tryghost.ai/) | ashby | [https://jobs.ashbyhq.com/ghost](https://jobs.ashbyhq.com/ghost) |
+| [Ghost](https://kujira.network/borrow) | greenhouse | [https://boards.greenhouse.io/ghost](https://boards.greenhouse.io/ghost) |
 | Gi Hr Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202630540H](https://www.mycareersfuture.gov.sg/search?uen=202630540H) |
 | Gic Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198102265N](https://www.mycareersfuture.gov.sg/search?uen=198102265N) |
+| Gie Foundations Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200810985M](https://www.mycareersfuture.gov.sg/search?uen=200810985M) |
 | Gientech Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199000991Z](https://www.mycareersfuture.gov.sg/search?uen=199000991Z) |
 | Gig International School Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201000716D](https://www.mycareersfuture.gov.sg/search?uen=201000716D) |
 | Gig Missions Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202205161Z](https://www.mycareersfuture.gov.sg/search?uen=202205161Z) |
@@ -5319,10 +5328,12 @@ A curated list of companies and their job boards, automatically updated daily.
 | Gsc Auto Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200817024H](https://www.mycareersfuture.gov.sg/search?uen=200817024H) |
 | Gsk Associate Builders Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200513836D](https://www.mycareersfuture.gov.sg/search?uen=200513836D) |
 | Gsl Engineering Works Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200916335D](https://www.mycareersfuture.gov.sg/search?uen=200916335D) |
+| Gsm Geotechnics Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202421990C](https://www.mycareersfuture.gov.sg/search?uen=202421990C) |
 | Gsm Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199204615K](https://www.mycareersfuture.gov.sg/search?uen=199204615K) |
 | GSR Markets | greenhouse | [https://boards.greenhouse.io/gsrmarkets](https://boards.greenhouse.io/gsrmarkets) |
 | Gsv Electrical Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201301980D](https://www.mycareersfuture.gov.sg/search?uen=201301980D) |
 | Gt Engrg Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201911723K](https://www.mycareersfuture.gov.sg/search?uen=201911723K) |
+| Gt Industrial Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199101766G](https://www.mycareersfuture.gov.sg/search?uen=199101766G) |
 | Gtg Studios Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202555688R](https://www.mycareersfuture.gov.sg/search?uen=202555688R) |
 | Gtm Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201401243G](https://www.mycareersfuture.gov.sg/search?uen=201401243G) |
 | Gtrust Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202123174E](https://www.mycareersfuture.gov.sg/search?uen=202123174E) |
@@ -5987,6 +5998,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Icpm Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201605513E](https://www.mycareersfuture.gov.sg/search?uen=201605513E) |
 | Id Integrated Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201621930G](https://www.mycareersfuture.gov.sg/search?uen=201621930G) |
 | Id Products Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201705952G](https://www.mycareersfuture.gov.sg/search?uen=201705952G) |
+| ID21 Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199805843N](https://www.mycareersfuture.gov.sg/search?uen=199805843N) |
 | Idas Service Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201523932W](https://www.mycareersfuture.gov.sg/search?uen=201523932W) |
 | Idas Technology Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200710726N](https://www.mycareersfuture.gov.sg/search?uen=200710726N) |
 | Idc Technologies (Singapore) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201900629G](https://www.mycareersfuture.gov.sg/search?uen=201900629G) |
@@ -6289,10 +6301,12 @@ A curated list of companies and their job boards, automatically updated daily.
 | Interest Protocol | greenhouse | [https://boards.greenhouse.io/interest](https://boards.greenhouse.io/interest) |
 | Intergraph Process, Power And Offshore Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199908039D](https://www.mycareersfuture.gov.sg/search?uen=199908039D) |
 | Interiality Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202013984M](https://www.mycareersfuture.gov.sg/search?uen=202013984M) |
+| Interisland Technology And Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202024104H](https://www.mycareersfuture.gov.sg/search?uen=202024104H) |
 | Interlift Sales Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198306090C](https://www.mycareersfuture.gov.sg/search?uen=198306090C) |
 | Interlocal Exim Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198602384C](https://www.mycareersfuture.gov.sg/search?uen=198602384C) |
 | Interlock Security And Investigation Services Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199601733N](https://www.mycareersfuture.gov.sg/search?uen=199601733N) |
 | Intermech Machinery Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199000893G](https://www.mycareersfuture.gov.sg/search?uen=199000893G) |
+| International Baccalaureate Organization (Singapore Branch) | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=S91FC4345J](https://www.mycareersfuture.gov.sg/search?uen=S91FC4345J) |
 | International Combustion Technic Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198902894W](https://www.mycareersfuture.gov.sg/search?uen=198902894W) |
 | International Corporate Group Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202518694C](https://www.mycareersfuture.gov.sg/search?uen=202518694C) |
 | International Data Corporation Asia/Pacific Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199603627D](https://www.mycareersfuture.gov.sg/search?uen=199603627D) |
@@ -6577,7 +6591,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Jinyue Aluminium Engineering (Singapore) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200610467H](https://www.mycareersfuture.gov.sg/search?uen=200610467H) |
 | Jirafff Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201625651E](https://www.mycareersfuture.gov.sg/search?uen=201625651E) |
 | Jito | lever | [https://jobs.lever.co/jito](https://jobs.lever.co/jito) |
-| [Jito](https://jito.network/) | ashby | [https://jobs.ashbyhq.com/jito-labs](https://jobs.ashbyhq.com/jito-labs) |
+| [Jito Foundation](https://jito.network/) | ashby | [https://jobs.ashbyhq.com/jito-labs](https://jobs.ashbyhq.com/jito-labs) |
 | Jito Labs | getro | [getro/jito-labs](getro/jito-labs) |
 | [Jito Liquid Staking](https://jito.network) | lever | [https://jobs.lever.co/jito.wtf](https://jobs.lever.co/jito.wtf) |
 | Jiu Niu Construction Group Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202512724H](https://www.mycareersfuture.gov.sg/search?uen=202512724H) |
@@ -6708,6 +6722,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Juno | greenhouse | [https://boards.greenhouse.io/juno](https://boards.greenhouse.io/juno) |
 | Jupiter | getro | [getro/jupiter-2-051c86c1-68fc-4de2-a5d3-406864e3e717](getro/jupiter-2-051c86c1-68fc-4de2-a5d3-406864e3e717) |
 | Jurong Engineering Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200500869G](https://www.mycareersfuture.gov.sg/search?uen=200500869G) |
+| Jurong Epc Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202328916R](https://www.mycareersfuture.gov.sg/search?uen=202328916R) |
 | Jurong Marine Cold Storage (Private) Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197100583D](https://www.mycareersfuture.gov.sg/search?uen=197100583D) |
 | Jurong Port Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200007468N](https://www.mycareersfuture.gov.sg/search?uen=200007468N) |
 | Jus Delish Group Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201500902N](https://www.mycareersfuture.gov.sg/search?uen=201500902N) |
@@ -6833,7 +6848,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Kebabs Faktory Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202216231K](https://www.mycareersfuture.gov.sg/search?uen=202216231K) |
 | Kee Fa Construction Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202129409M](https://www.mycareersfuture.gov.sg/search?uen=202129409M) |
 | Keenfinity Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202441873K](https://www.mycareersfuture.gov.sg/search?uen=202441873K) |
-| [Keep Network](https://app.threshold.network/) | personio | [personio/app](personio/app) |
+| [KEEP Network](https://app.threshold.network/) | personio | [personio/app](personio/app) |
 | Kei & Wah Engineering Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197501503M](https://www.mycareersfuture.gov.sg/search?uen=197501503M) |
 | Kele & Associates Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199600827D](https://www.mycareersfuture.gov.sg/search?uen=199600827D) |
 | Keli Careers Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202000291D](https://www.mycareersfuture.gov.sg/search?uen=202000291D) |
@@ -6962,6 +6977,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Kingpoint Technology Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201308420H](https://www.mycareersfuture.gov.sg/search?uen=201308420H) |
 | Kingsforce Management Services Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199404569K](https://www.mycareersfuture.gov.sg/search?uen=199404569K) |
 | Kingsford Property Development Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201315997R](https://www.mycareersfuture.gov.sg/search?uen=201315997R) |
+| Kingsheng Industrial Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202203337D](https://www.mycareersfuture.gov.sg/search?uen=202203337D) |
 | Kingsmen Creatives Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200210790Z](https://www.mycareersfuture.gov.sg/search?uen=200210790Z) |
 | Kingwon Entertainment Management Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202430256R](https://www.mycareersfuture.gov.sg/search?uen=202430256R) |
 | Kinnva (Private) Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201839609Z](https://www.mycareersfuture.gov.sg/search?uen=201839609Z) |
@@ -7039,6 +7055,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Komstadt Systems Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201020623E](https://www.mycareersfuture.gov.sg/search?uen=201020623E) |
 | Konda Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202041623D](https://www.mycareersfuture.gov.sg/search?uen=202041623D) |
 | Kone Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197801381N](https://www.mycareersfuture.gov.sg/search?uen=197801381N) |
+| Konecranes (Singapore) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197200216G](https://www.mycareersfuture.gov.sg/search?uen=197200216G) |
 | [Kong](https://konghq.com/) | ashby | [https://jobs.ashbyhq.com/kong](https://jobs.ashbyhq.com/kong) |
 | Kong Jun Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200922573N](https://www.mycareersfuture.gov.sg/search?uen=200922573N) |
 | Kongsberg Maritime Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198700622W](https://www.mycareersfuture.gov.sg/search?uen=198700622W) |
@@ -7083,6 +7100,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Krisshop Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197401891E](https://www.mycareersfuture.gov.sg/search?uen=197401891E) |
 | Kristal Advisors (Sg) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201711235E](https://www.mycareersfuture.gov.sg/search?uen=201711235E) |
 | Kroll Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201218118N](https://www.mycareersfuture.gov.sg/search?uen=201218118N) |
+| Kronos Agency Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202223730C](https://www.mycareersfuture.gov.sg/search?uen=202223730C) |
 | Kronos Research | greenhouse | [https://boards.greenhouse.io/kronosresearch](https://boards.greenhouse.io/kronosresearch) |
 | Kronos Software Technology Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202209105M](https://www.mycareersfuture.gov.sg/search?uen=202209105M) |
 | Kruger Asia Holding Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199703131C](https://www.mycareersfuture.gov.sg/search?uen=199703131C) |
@@ -7526,8 +7544,8 @@ A curated list of companies and their job boards, automatically updated daily.
 | Look Capital Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202105063D](https://www.mycareersfuture.gov.sg/search?uen=202105063D) |
 | [Lookout](https://lookout.com/) | greenhouse | [https://boards.greenhouse.io/lookout](https://boards.greenhouse.io/lookout) |
 | Loonglobal Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201007046N](https://www.mycareersfuture.gov.sg/search?uen=201007046N) |
-| [Loop](https://loopcrypto.xyz/) | ashby | [https://jobs.ashbyhq.com/loopio](https://jobs.ashbyhq.com/loopio) |
 | [Loop](https://www.loopfi.xyz/) | greenhouse | [https://boards.greenhouse.io/loop](https://boards.greenhouse.io/loop) |
+| [Loop](https://loopcrypto.xyz/) | ashby | [https://jobs.ashbyhq.com/loopio](https://jobs.ashbyhq.com/loopio) |
 | [Loopscale](https://loop.sl) | getro | [getro/loopscale](getro/loopscale) |
 | LootSwap | ashby | [https://jobs.ashbyhq.com/loot-labs](https://jobs.ashbyhq.com/loot-labs) |
 | Lorikeet | getro | [getro/lorikeet](getro/lorikeet) |
@@ -7647,6 +7665,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Ma Kuang Chinese Medicine & Research Centre Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199901693G](https://www.mycareersfuture.gov.sg/search?uen=199901693G) |
 | Ma M&e Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202224572C](https://www.mycareersfuture.gov.sg/search?uen=202224572C) |
 | Mac Builder And Interior Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202004828D](https://www.mycareersfuture.gov.sg/search?uen=202004828D) |
+| Macallan Capital Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200805768N](https://www.mycareersfuture.gov.sg/search?uen=200805768N) |
 | Macbuild Construction Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200708200D](https://www.mycareersfuture.gov.sg/search?uen=200708200D) |
 | Mach | ashby | [https://jobs.ashbyhq.com/mach](https://jobs.ashbyhq.com/mach) |
 | Mach9 | ashby | [https://jobs.ashbyhq.com/mach9](https://jobs.ashbyhq.com/mach9) |
@@ -8002,6 +8021,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Merieux Nutrisciences Aq (Singapore) Lab Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200914855H](https://www.mycareersfuture.gov.sg/search?uen=200914855H) |
 | Merit Circle | greenhouse | [https://boards.greenhouse.io/merit](https://boards.greenhouse.io/merit) |
 | Merit Medical Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198302229N](https://www.mycareersfuture.gov.sg/search?uen=198302229N) |
+| [Merit Systems](https://merit.systems/) | ashby | [https://jobs.ashbyhq.com/merit](https://jobs.ashbyhq.com/merit) |
 | Merkle Science | lever | [https://jobs.lever.co/merklescience](https://jobs.lever.co/merklescience) |
 | Merlin Labs | lever | [https://jobs.lever.co/merlinlabs](https://jobs.lever.co/merlinlabs) |
 | Merlin Md Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200205641R](https://www.mycareersfuture.gov.sg/search?uen=200205641R) |
@@ -8410,6 +8430,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Multipower Distribution Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200009266R](https://www.mycareersfuture.gov.sg/search?uen=200009266R) |
 | Multistor Storage Solution Providers Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200411782M](https://www.mycareersfuture.gov.sg/search?uen=200411782M) |
 | Multitest Electronic Systems (Asia) | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=53074093A](https://www.mycareersfuture.gov.sg/search?uen=53074093A) |
+| Multivac Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200616292C](https://www.mycareersfuture.gov.sg/search?uen=200616292C) |
 | Multiverse | ashby | [https://jobs.ashbyhq.com/multiverse](https://jobs.ashbyhq.com/multiverse) |
 | Multron Systems Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198500721N](https://www.mycareersfuture.gov.sg/search?uen=198500721N) |
 | Mun Hean Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198100294H](https://www.mycareersfuture.gov.sg/search?uen=198100294H) |
@@ -9486,6 +9507,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Peoplesearch Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200102823H](https://www.mycareersfuture.gov.sg/search?uen=200102823H) |
 | Pep & Co. Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202119114H](https://www.mycareersfuture.gov.sg/search?uen=202119114H) |
 | Pepper Cloud Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201702434C](https://www.mycareersfuture.gov.sg/search?uen=201702434C) |
+| Pepper Internet Technology Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202229594K](https://www.mycareersfuture.gov.sg/search?uen=202229594K) |
 | Pepperl+Fuchs Asia Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197902272W](https://www.mycareersfuture.gov.sg/search?uen=197902272W) |
 | Percept Solutions Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201826570H](https://www.mycareersfuture.gov.sg/search?uen=201826570H) |
 | Perena | getro | [getro/perena](getro/perena) |
@@ -9815,6 +9837,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | PricewaterhouseCoopers Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201003116E](https://www.mycareersfuture.gov.sg/search?uen=201003116E) |
 | Pride-Chem Industries Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198703233M](https://www.mycareersfuture.gov.sg/search?uen=198703233M) |
 | [Prima](https://prima.it) | lever | [https://jobs.lever.co/prima](https://jobs.lever.co/prima) |
+| Prima Food Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199000742W](https://www.mycareersfuture.gov.sg/search?uen=199000742W) |
 | Prima Lighting Centre | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=46533300A](https://www.mycareersfuture.gov.sg/search?uen=46533300A) |
 | Prima Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=196100049Z](https://www.mycareersfuture.gov.sg/search?uen=196100049Z) |
 | Primarius Staffing Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201421395D](https://www.mycareersfuture.gov.sg/search?uen=201421395D) |
@@ -9948,6 +9971,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Psgourmet Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200416445M](https://www.mycareersfuture.gov.sg/search?uen=200416445M) |
 | Psideo (Singapore) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200822282H](https://www.mycareersfuture.gov.sg/search?uen=200822282H) |
 | PsiQuantum | getro | [getro/psiquantum](getro/psiquantum) |
+| Psk Asia Inc. (Singapore Branch) | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=T05FC6628E](https://www.mycareersfuture.gov.sg/search?uen=T05FC6628E) |
 | Psn Engineering Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202440283Z](https://www.mycareersfuture.gov.sg/search?uen=202440283Z) |
 | Psv Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201938681C](https://www.mycareersfuture.gov.sg/search?uen=201938681C) |
 | Psykhe Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201820322Z](https://www.mycareersfuture.gov.sg/search?uen=201820322Z) |
@@ -10185,6 +10209,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Rayton Solutions Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201308280R](https://www.mycareersfuture.gov.sg/search?uen=201308280R) |
 | Rayyan Technologies Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202218083Z](https://www.mycareersfuture.gov.sg/search?uen=202218083Z) |
 | Razer (Asia-Pacific) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200312968N](https://www.mycareersfuture.gov.sg/search?uen=200312968N) |
+| Razvogue Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201913636N](https://www.mycareersfuture.gov.sg/search?uen=201913636N) |
 | Rb Corp Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201211141C](https://www.mycareersfuture.gov.sg/search?uen=201211141C) |
 | Rbc Trust Company (Singapore) Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199504677Z](https://www.mycareersfuture.gov.sg/search?uen=199504677Z) |
 | Rbma Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201815787M](https://www.mycareersfuture.gov.sg/search?uen=201815787M) |
@@ -10290,8 +10315,8 @@ A curated list of companies and their job boards, automatically updated daily.
 | Relativity Space | greenhouse | [https://boards.greenhouse.io/relativity](https://boards.greenhouse.io/relativity) |
 | Relax One Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202209798G](https://www.mycareersfuture.gov.sg/search?uen=202209798G) |
 | Relay | ashby | [https://jobs.ashbyhq.com/relayfi](https://jobs.ashbyhq.com/relayfi) |
-| [Relay](https://relay.app/) | ashby | [https://jobs.ashbyhq.com/relay](https://jobs.ashbyhq.com/relay) |
 | Relay | getro | [getro/relay-2](getro/relay-2) |
+| [Relay](https://relay.app/) | ashby | [https://jobs.ashbyhq.com/relay](https://jobs.ashbyhq.com/relay) |
 | Relevance AI | ashby | [https://jobs.ashbyhq.com/relevanceai](https://jobs.ashbyhq.com/relevanceai) |
 | Relevance Lab Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201115096G](https://www.mycareersfuture.gov.sg/search?uen=201115096G) |
 | Reliance Assurance Llp | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=T11LL1557B](https://www.mycareersfuture.gov.sg/search?uen=T11LL1557B) |
@@ -10612,6 +10637,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | S C Mohan Pac | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201215386C](https://www.mycareersfuture.gov.sg/search?uen=201215386C) |
 | S C Teo Pac | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202431272N](https://www.mycareersfuture.gov.sg/search?uen=202431272N) |
 | S M Systems Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199606206W](https://www.mycareersfuture.gov.sg/search?uen=199606206W) |
+| S P Engineering (S) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202504075R](https://www.mycareersfuture.gov.sg/search?uen=202504075R) |
 | S Team Technic Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202218926G](https://www.mycareersfuture.gov.sg/search?uen=202218926G) |
 | S Trust Construction Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202557900D](https://www.mycareersfuture.gov.sg/search?uen=202557900D) |
 | S&j Market Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201815993K](https://www.mycareersfuture.gov.sg/search?uen=201815993K) |
@@ -11025,6 +11051,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Sg Wireman Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202007528H](https://www.mycareersfuture.gov.sg/search?uen=202007528H) |
 | Sg50 Construction & Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201534946H](https://www.mycareersfuture.gov.sg/search?uen=201534946H) |
 | Sgcm Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200722249K](https://www.mycareersfuture.gov.sg/search?uen=200722249K) |
+| Sgdr Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201821025E](https://www.mycareersfuture.gov.sg/search?uen=201821025E) |
 | Sget Sg Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202207601H](https://www.mycareersfuture.gov.sg/search?uen=202207601H) |
 | Sgft Group Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201633393Z](https://www.mycareersfuture.gov.sg/search?uen=201633393Z) |
 | Sgi Enterprise | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=53523032W](https://www.mycareersfuture.gov.sg/search?uen=53523032W) |
@@ -11245,6 +11272,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Singapore Airlines Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197200078R](https://www.mycareersfuture.gov.sg/search?uen=197200078R) |
 | Singapore Ale Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201413636R](https://www.mycareersfuture.gov.sg/search?uen=201413636R) |
 | Singapore Asahi Chemical & Solder Industries Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197700642W](https://www.mycareersfuture.gov.sg/search?uen=197700642W) |
+| Singapore Association of the Visually Handicapped | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=S61SS0119J](https://www.mycareersfuture.gov.sg/search?uen=S61SS0119J) |
 | Singapore Athletic Association | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=S63SS0015L](https://www.mycareersfuture.gov.sg/search?uen=S63SS0015L) |
 | Singapore Baseball and Softball Association | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=S60SS0022B](https://www.mycareersfuture.gov.sg/search?uen=S60SS0022B) |
 | Singapore Bible College Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201020904N](https://www.mycareersfuture.gov.sg/search?uen=201020904N) |
@@ -11565,8 +11593,8 @@ A curated list of companies and their job boards, automatically updated daily.
 | Sokin Capital Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202033347D](https://www.mycareersfuture.gov.sg/search?uen=202033347D) |
 | Sol Luminaire Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201401346N](https://www.mycareersfuture.gov.sg/search?uen=201401346N) |
 | [Sola](https://sola.ai/) | ashby | [https://jobs.ashbyhq.com/sola](https://jobs.ashbyhq.com/sola) |
-| [Solana](https://solana.com/) | ashby | [https://jobs.ashbyhq.com/solanalabs](https://jobs.ashbyhq.com/solanalabs) |
 | Solana | greenhouse | [https://boards.greenhouse.io/solana](https://boards.greenhouse.io/solana) |
+| [Solana](https://solana.com/) | ashby | [https://jobs.ashbyhq.com/solanalabs](https://jobs.ashbyhq.com/solanalabs) |
 | [Solana Foundation](https://solana.org/) | ashby | [https://jobs.ashbyhq.com/solana foundation](https://jobs.ashbyhq.com/solana foundation) |
 | Solana Jobs | getro | [getro/858](getro/858) |
 | Solar Era Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201915225E](https://www.mycareersfuture.gov.sg/search?uen=201915225E) |
@@ -12468,6 +12496,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Techzu Ichicode Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202011295C](https://www.mycareersfuture.gov.sg/search?uen=202011295C) |
 | Teck Sang Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197301209G](https://www.mycareersfuture.gov.sg/search?uen=197301209G) |
 | Tecnisco Advanced Materials Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200911856K](https://www.mycareersfuture.gov.sg/search?uen=200911856K) |
+| Teco Electric & Machinery (Pte .) Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197201331H](https://www.mycareersfuture.gov.sg/search?uen=197201331H) |
 | Tecs Fire & Safety Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201107467M](https://www.mycareersfuture.gov.sg/search?uen=201107467M) |
 | Tecson Engineering Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198602817W](https://www.mycareersfuture.gov.sg/search?uen=198602817W) |
 | Tecstation Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202023577M](https://www.mycareersfuture.gov.sg/search?uen=202023577M) |
@@ -12510,8 +12539,8 @@ A curated list of companies and their job boards, automatically updated daily.
 | [Templar Protocol](https://www.templarfi.org/) | bamboohr | [https://templar.bamboohr.com/careers](https://templar.bamboohr.com/careers) |
 | Tempo Design Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201135683E](https://www.mycareersfuture.gov.sg/search?uen=201135683E) |
 | [Tempo Stablecoin Dex](https://tempo.xyz/) | ashby | [https://jobs.ashbyhq.com/tempo-xyz](https://jobs.ashbyhq.com/tempo-xyz) |
-| Temporal | getro | [getro/temporal-2-0e59b0f4-74c3-42dc-8847-5e62e8055075](getro/temporal-2-0e59b0f4-74c3-42dc-8847-5e62e8055075) |
 | [Temporal](https://temporal.io/) | ashby | [https://jobs.ashbyhq.com/temporal](https://jobs.ashbyhq.com/temporal) |
+| Temporal | getro | [getro/temporal-2-0e59b0f4-74c3-42dc-8847-5e62e8055075](getro/temporal-2-0e59b0f4-74c3-42dc-8847-5e62e8055075) |
 | Tempserv Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200608898H](https://www.mycareersfuture.gov.sg/search?uen=200608898H) |
 | Temus Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202020626D](https://www.mycareersfuture.gov.sg/search?uen=202020626D) |
 | Ten Am Salon Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202516171W](https://www.mycareersfuture.gov.sg/search?uen=202516171W) |
@@ -13395,6 +13424,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Vector Search Professionals | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=53126448C](https://www.mycareersfuture.gov.sg/search?uen=53126448C) |
 | Vector Sky Defense Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202600201K](https://www.mycareersfuture.gov.sg/search?uen=202600201K) |
 | [Veda](https://veda.tech) | lever | [https://jobs.lever.co/vedatechlabs](https://jobs.lever.co/vedatechlabs) |
+| Veeam Software Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201305429W](https://www.mycareersfuture.gov.sg/search?uen=201305429W) |
 | Veeda Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201713271E](https://www.mycareersfuture.gov.sg/search?uen=201713271E) |
 | Veep Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202500918W](https://www.mycareersfuture.gov.sg/search?uen=202500918W) |
 | Vega Instruments (Sea) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199900189K](https://www.mycareersfuture.gov.sg/search?uen=199900189K) |
@@ -13556,6 +13586,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Viva Process Maintenance Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202432403C](https://www.mycareersfuture.gov.sg/search?uen=202432403C) |
 | Vivid Media Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202245315C](https://www.mycareersfuture.gov.sg/search?uen=202245315C) |
 | Vivo Surgical Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201814192G](https://www.mycareersfuture.gov.sg/search?uen=201814192G) |
+| Vivon Sg | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=53377111X](https://www.mycareersfuture.gov.sg/search?uen=53377111X) |
 | Vizzio Technologies Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201924489R](https://www.mycareersfuture.gov.sg/search?uen=201924489R) |
 | Vland Consultants Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201209861C](https://www.mycareersfuture.gov.sg/search?uen=201209861C) |
 | Vm Federation Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201704479Z](https://www.mycareersfuture.gov.sg/search?uen=201704479Z) |
@@ -13621,6 +13652,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | W.H. Brennan & Company (Private) Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=194700156E](https://www.mycareersfuture.gov.sg/search?uen=194700156E) |
 | W.L.P Academy Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202112882D](https://www.mycareersfuture.gov.sg/search?uen=202112882D) |
 | W.L.P Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201334715D](https://www.mycareersfuture.gov.sg/search?uen=201334715D) |
+| W2 Industrial Services Hub Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200700531E](https://www.mycareersfuture.gov.sg/search?uen=200700531E) |
 | W2SQUARE Consultancy Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201411040D](https://www.mycareersfuture.gov.sg/search?uen=201411040D) |
 | Waabi | lever | [https://jobs.lever.co/waabi](https://jobs.lever.co/waabi) |
 | [Wabi AI](https://wabi.ai/) | ashby | [https://jobs.ashbyhq.com/wabi](https://jobs.ashbyhq.com/wabi) |
@@ -13798,6 +13830,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Wika Instrumentation Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199902349C](https://www.mycareersfuture.gov.sg/search?uen=199902349C) |
 | [Wikimedia Foundation](https://wikimediafoundation.org) | greenhouse | [https://boards.greenhouse.io/wikimedia](https://boards.greenhouse.io/wikimedia) |
 | Wild Dynasty Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202037158D](https://www.mycareersfuture.gov.sg/search?uen=202037158D) |
+| Wilhelmsen Marine Personnel Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202520776Z](https://www.mycareersfuture.gov.sg/search?uen=202520776Z) |
 | Wilhelmsen Ships Service (S) Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=197501948R](https://www.mycareersfuture.gov.sg/search?uen=197501948R) |
 | Williams Lea Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200108008Z](https://www.mycareersfuture.gov.sg/search?uen=200108008Z) |
 | Williams-Sonoma Singapore Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200821051N](https://www.mycareersfuture.gov.sg/search?uen=200821051N) |
@@ -13906,7 +13939,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Workplus Recruitment Centre Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199401176D](https://www.mycareersfuture.gov.sg/search?uen=199401176D) |
 | WorkWhile | ashby | [https://jobs.ashbyhq.com/workwhilejobs](https://jobs.ashbyhq.com/workwhilejobs) |
 | Workyard | getro | [getro/workyard](getro/workyard) |
-| [World](https://world.xyz/) | ashby | [https://jobs.ashbyhq.com/worldlabs](https://jobs.ashbyhq.com/worldlabs) |
+| [world](https://world.xyz/) | ashby | [https://jobs.ashbyhq.com/worldlabs](https://jobs.ashbyhq.com/worldlabs) |
 | [World Chain](https://world.org/) | bamboohr | [https://world.bamboohr.com/careers](https://world.bamboohr.com/careers) |
 | World Markets Spot | ashby | [https://jobs.ashbyhq.com/world-foundation](https://jobs.ashbyhq.com/world-foundation) |
 | [World Mechanics](https://worldmechanics.ai) | ashby | [https://jobs.ashbyhq.com/worldmechanics](https://jobs.ashbyhq.com/worldmechanics) |
@@ -14207,6 +14240,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Yw Engineering Services Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200719927C](https://www.mycareersfuture.gov.sg/search?uen=200719927C) |
 | Ywl Electrical Engineering Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202611608Z](https://www.mycareersfuture.gov.sg/search?uen=202611608Z) |
 | Ywl Engineering Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199804921E](https://www.mycareersfuture.gov.sg/search?uen=199804921E) |
+| Ywy Technologies Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=202131897K](https://www.mycareersfuture.gov.sg/search?uen=202131897K) |
 | Yy Circle (Sg) Private Limited | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201918982Z](https://www.mycareersfuture.gov.sg/search?uen=201918982Z) |
 | Z Builders Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201534038G](https://www.mycareersfuture.gov.sg/search?uen=201534038G) |
 | Z L Interior | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=53167167D](https://www.mycareersfuture.gov.sg/search?uen=53167167D) |
@@ -14300,6 +14334,7 @@ A curated list of companies and their job boards, automatically updated daily.
 | Zillow | bamboohr | [https://zillow.bamboohr.com/careers](https://zillow.bamboohr.com/careers) |
 | Zimmer Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=198201948K](https://www.mycareersfuture.gov.sg/search?uen=198201948K) |
 | Zinc Design Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=200605814N](https://www.mycareersfuture.gov.sg/search?uen=200605814N) |
+| Zinnia Packaging (S) Pte Ltd | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=199806375W](https://www.mycareersfuture.gov.sg/search?uen=199806375W) |
 | Zip | ashby | [https://jobs.ashbyhq.com/zip](https://jobs.ashbyhq.com/zip) |
 | Zip Security Service Pte. Ltd. | mycareersfuture | [https://www.mycareersfuture.gov.sg/search?uen=201006821N](https://www.mycareersfuture.gov.sg/search?uen=201006821N) |
 | [Zipline](https://flyzipline.com/) | greenhouse | [https://boards.greenhouse.io/flyzipline](https://boards.greenhouse.io/flyzipline) |
